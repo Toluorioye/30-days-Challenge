@@ -1,7 +1,10 @@
 /*  */
+body{
+    background-color: rgb(162, 118, 204);
+}
 h1{
     text-align: center;
-    color: blueviolet;
+    color: rgb(127, 96, 156);
     font-size: 30px;
 }
 p{
@@ -27,6 +30,6 @@ h1, h2, h3{
     text-decoration: underline;
     text-transform: uppercase;
 }
-ul li{
+nav ul li{
     list-style-type: none;
 }
