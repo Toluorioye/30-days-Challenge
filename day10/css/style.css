@@ -1,0 +1,32 @@
+/*  */
+h1{
+    text-align: center;
+    color: blueviolet;
+    font-size: 30px;
+}
+p{
+    text-align: center;
+    font-style: normal;
+}
+a{
+    text-align: center;
+
+    text-decoration: none;
+}
+.card{
+    text-align: center;
+    background-color: rgb(232, 218, 235);
+}
+#main-title{
+    text-align: center;
+    background-color: navy;
+    color: skyblue;
+    text-transform: uppercase;
+}
+h1, h2, h3{
+    text-decoration: underline;
+    text-transform: uppercase;
+}
+ul li{
+    list-style-type: none;
+}
