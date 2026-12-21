@@ -1,0 +1,79 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding:0
+}
+header{
+    background-color: rgb(235, 235, 217);
+    padding: 40px;
+}
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items: center;
+}
+ ul{
+    display: flex;
+    list-style: none;
+}
+ li {
+     padding: 20px; 
+}
+li a{
+    text-decoration: none;
+    color: rgb(97, 44, 7);
+}
+
+.boxes{
+    max-width: 100vw;
+    margin:10px 50px;
+    padding: 50px;
+    display:flex;
+    background-color: aqua;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    /* flex-direction: column; */
+}
+.boxblue{
+    background-color: blue;
+    width: 100px;
+    height: 100px;
+}
+.boxred{
+    background-color: red;
+    width: 100px;
+    height: 100px;
+}
+.boxorange{
+    background-color: orange;
+    width: 100px;
+    height: 100px;
+}
+.boxgrey{
+    background-color: grey;
+    width: 100px;
+    height: 100px;
+}
+.service-cards{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin:10px 10px;
+    padding: 50px;
+}
+.card img{
+    border-radius: 20px;
+    height: 150px;
+    width: 150px;
+}
+.card{
+    flex: 1 1 250px;
+}
+.hero{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 60vh;
+    background-color: rgb(255, 241, 222);
+}
