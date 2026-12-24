@@ -1,31 +1,23 @@
-/*  */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
 body{
-    background-color: rgb(162, 118, 204);
+    background-color: rgb(241, 238, 245);
 }
 h1{
-    text-align: center;
     color: rgb(127, 96, 156);
-    font-size: 30px;
-}
-p{
-    text-align: center;
-    font-style: normal;
-}
-a{
-    text-align: center;
-
     text-decoration: none;
 }
+
 header{
     position: sticky;
     top: 0;
     background-color: rgb(159, 77, 235);
     z-index: 100;
 }
-.card{
-    text-align: center;
-    background-color: rgb(232, 218, 235);
-}
+
 #main-title{
     text-align: center;
     background-color: navy;
@@ -33,14 +25,50 @@ header{
     text-transform: uppercase;
 }
 h1, h2, h3{
-    text-decoration: underline;
     text-transform: uppercase;
+    padding: 20px;
+}
+.navbar ul{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 30px;
+
 }
 nav ul li{
     list-style-type: none;
 }
-.hero{
-    background-image: url('../day-04/images/IMG_1221.JPG');  
-    background-size: cover;
-    background-position: center;
+a{
+    text-decoration: none;
+}
+.card{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+.hero-section{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    max-width: 100vw;
+    min-height: 80vh;
+    background-color: rgb(232, 218, 235);
+}
+figure .hero-img{
+    width: 80vw;
+    height: auto;
+    border-radius: 25px;
+}
+.sub-sec, footer{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 50px 80px; 
+}
+footer{
+    background-color: rgb(159, 77, 235); 
 }

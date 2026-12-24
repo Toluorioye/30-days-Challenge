@@ -1,0 +1,85 @@
+:root{
+    --primary-color: rgb(241, 238, 245);
+    --navfooter-color: rgb(159, 77, 235);
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: var(--primary-color);
+}
+h1{
+    color: rgb(127, 96, 156);
+    text-decoration: none;
+}
+
+header{
+    position: sticky;
+    top: 0;
+    background-color: var(--navfooter-color);
+    z-index: 100;
+}
+
+#main-title{
+    text-align: center;
+    background-color: navy;
+    color: skyblue;
+    text-transform: uppercase;
+}
+h1, h2, h3{
+    text-transform: uppercase;
+    padding: 20px;
+}
+.navbar ul{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 30px;
+
+}
+nav ul li{
+    list-style-type: none;
+}
+a{
+    text-decoration: none;
+    transition: color 0.3s ease
+}
+a:hover{
+    color: pink;
+}
+a:focus-visible{
+    outline: 2px solid pink;
+}
+.card{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+.hero-section{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    max-width: 100vw;
+    min-height: 80vh;
+    background-color: rgb(232, 218, 235);
+}
+figure .hero-img{
+    width: 80vw;
+    height: auto;
+    border-radius: 25px;
+}
+.sub-sec, footer{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 50px 80px; 
+}
+footer{
+   background-color: var(--navfooter-color); 
+}
