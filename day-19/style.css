@@ -1,0 +1,118 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+:root{
+    --primary-purple: #873FE8;
+    --deep-purple: #6D28D9;
+    --black: #15121D;
+    --white: #f8f1f1;
+    
+}
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: "Poppins", sans-serif;
+}
+.header-container{
+    display: flex;
+    justify-content: space-between;
+    position:sticky;
+    top:0;
+    background-color: var(--black);
+}
+.logo{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:20px
+}
+.logo span{
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: purple;
+    padding-left: 5px;
+}
+.logo p{
+    margin-top: -15px;
+}
+.nav-container ul{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:10px;
+    margin:10px
+}
+ul li{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    list-style-type:none;
+    padding:10px;
+}
+ul li a{
+    text-decoration:none;
+    color: var(--white);
+    padding: 10px;
+    /* transition: color 0.3s ease; */
+}
+ul li a:hover{
+    background-color: purple;
+    color: white;
+    border-radius: 15px;
+}
+.head-img{
+    background-image: url('./images/gym-hero-img.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    width: 100%;
+}
+.hero-container{
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: self-start;
+    padding-left: 30px;
+}
+.hero-container p,h2,h1,p{
+    color: var(--white);
+}
+.hero-button{
+    background-color: var(--black);
+    border: none;
+    padding: 20px;
+    font-size: 1.25rem;
+    color: var(--white);
+    margin: 20px 0;
+    border-radius: 20px;
+}
+
+.services-container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 40px 10px 20px;
+}
+.services-grid{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    column-gap: 20px;
+    padding: 40px;
+}
+.about-container{
+    padding: 40px;
+    margin: 10px 10px 20px;
+}
+.about-title{
+    text-align: center;
+    margin-bottom: 20px;
+}
+.button{
+    background-color: var(--black);
+    border: none;
+    padding: 10px;
+    font-size: 1rem;
+    color: var(--white);
+    margin: 20px 0;
+    border-radius: 20px;
+}
