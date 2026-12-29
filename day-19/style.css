@@ -1,34 +1,45 @@
 @import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
 :root{
-    --primary-purple: #873FE8;
+    --primary-buttons: #873FE8;
     --deep-purple: #6D28D9;
     --black: #15121D;
     --white: #f8f1f1;
-    
+    --light-purple: #f7f7f7;
+    --soft-lavender: #EDE3FF;
+    --dark-purple: #2D1B4E;
+    --charcoal: #211F29;
+    --grey: #77717F;
 }
+
 *{
     margin:0;
     padding:0;
     box-sizing:border-box;
     font-family: "Poppins", sans-serif;
 }
+body{
+    background-color: var(--dark-purple);
+    color: #3a2f62;
+}
 .header-container{
     display: flex;
-    justify-content: space-between;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
     position:sticky;
     top:0;
     background-color: var(--black);
 }
+.logoicon{
+    color: var(--soft-lavender)
+}
 .logo{
-    display:flex;
-    align-items:center;
-    justify-content:space-between;
     padding:20px
 }
 .logo span{
     font-size: 1.5rem;
     font-weight: 700;
-    color: purple;
+    color: var(--deep-purple);
     padding-left: 5px;
 }
 .logo p{
@@ -36,9 +47,10 @@
 }
 .nav-container ul{
     display:flex;
+    flex-direction: column;
     justify-content:space-between;
     align-items:center;
-    padding:10px;
+    /* padding:10px; */
     margin:10px
 }
 ul li{
@@ -46,7 +58,7 @@ ul li{
     justify-content:space-between;
     align-items:center;
     list-style-type:none;
-    padding:10px;
+    /* padding:10px; */
 }
 ul li a{
     text-decoration:none;
@@ -93,9 +105,18 @@ ul li a:hover{
     align-items: center;
     margin: 40px 10px 20px;
 }
+.service-title{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.sectionheading{
+    color: var(--light-purple);
+    font-size: 1.2rem;
+}
 .services-grid{
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns:  1fr;
     column-gap: 20px;
     padding: 40px;
 }
@@ -115,4 +136,7 @@ ul li a:hover{
     color: var(--white);
     margin: 20px 0;
     border-radius: 20px;
+}
+main{
+ 
 }
